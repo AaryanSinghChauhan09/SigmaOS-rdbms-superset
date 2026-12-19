@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rdbms-superset-maintenance
-description: Maintain SigmaOS-rdbms-superset (system): SigmaOS RDBMS — Apache Superset BI on relational data
+description: "Maintain SigmaOS-rdbms-superset (system): SigmaOS RDBMS — Apache Superset BI on relational data"
 ---
 
 # SigmaOS-rdbms-superset Maintenance & Parity Skill
