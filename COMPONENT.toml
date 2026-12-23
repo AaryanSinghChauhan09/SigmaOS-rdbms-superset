@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-rdbms-superset"
 version = "0.1.0"
-category = "database"
+category = "Components"
 description = "SigmaOS RDBMS — Apache Superset BI on relational data"
 language = "rust"
 license = "GPL-3.0-or-later"
