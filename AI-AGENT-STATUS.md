@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-rdbms-superset
-- **Description:** SigmaOS RDBMS — Apache Superset BI on relational data
+- **Description:** RDBMS — Apache Superset BI on relational data
 - **Implementation:** Rust — 2 source file(s), ~387 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore(manifest): align category field with registry taxonomy (2026-12-23)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 
